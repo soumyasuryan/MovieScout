@@ -3,7 +3,6 @@
   <b>A simple React app to search and explore movies using the OMDb API</b>
 </p>
 
----
 
 ## 🚀 Features
 - 🔍 **Search for any movie by name**
@@ -12,7 +11,6 @@
 - 🎭 **Awards, language, country, and box office collection**
 - ⚡ **Clean UI** with loading and error handling
 
----
 
 ## 🛠️ Tech Stack
 - ⚛️ **React.js** (Frontend)
@@ -20,7 +18,12 @@
 - 🎨 **Tailwind CSS** (Styling)
 - 🎥 **OMDb API** (Movie data source)
 
----
+
+## 🏷️ About This Repo
+
+Although GitHub shows JavaScript ~94%, this is a React project.
+GitHub’s language stats count only the file extensions (.js, .jsx), so React isn’t listed separately.
+
 
 ## 📦 Installation & Setup
 
