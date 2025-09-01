@@ -45,7 +45,7 @@ function SearchForm() {
         className="flex flex-col items-center mt-20 space-y-8"
         onSubmit={handleSubmit}
       >
-        <h1 className="text-5xl font-bold text-center">
+        <h1 className="text-3xl sm:text-5xl font-bold text-center">
           Search Any Movie
         </h1>
 
@@ -53,19 +53,20 @@ function SearchForm() {
           From classics to the latest hits — search it all
         </h2>
 
-        <div className="flex space-x-4">
-          <input 
-            type="text" 
-            placeholder="Enter Movie Name..." 
-            className="h-14 w-96 px-6 text-xl border-4 border-gray-400 rounded-2xl focus:outline-none focus:ring-2 focus:ring-green-600"
-            onChange={(e) => setMovieName(e.target.value)}
-          />
-          <input 
-            type="submit" 
-            value="Search"
-            className="bg-green-700 text-white px-6 rounded-lg cursor-pointer hover:bg-green-800 transition"
-          />
-        </div>
+        <div className="flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
+  <input 
+    type="text" 
+    placeholder="Enter Movie Name..." 
+    className="h-14 w-full sm:w-96 px-6 text-xl border-4 border-gray-400 rounded-2xl focus:outline-none focus:ring-2 focus:ring-green-600"
+    onChange={(e) => setMovieName(e.target.value)}
+  />
+  <input 
+    type="submit" 
+    value="Search"
+    className="bg-green-700 text-white px-6 h-14 rounded-lg cursor-pointer hover:bg-green-800 transition"
+  />
+</div>
+
       </form>
 
    

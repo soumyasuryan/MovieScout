@@ -1,12 +1,11 @@
 import React from "react";
 
 function MovieDetail({ movie }) {
-  if (!movie) return null; // 🔹 Only render if we have a movie object
+  if (!movie) return null; 
 
   return (
-    <div className="max-w-4xl mx-auto mt-10 p-6 bg-white shadow-2xl rounded-2xl">
-      {/* Poster + Title */}
-      <div className="flex flex-col md:flex-row">
+    <div className="max-w-4xl sm:w-xl mx-auto mt-10 p-6 bg-white shadow-2xl rounded-2xl">
+      <div className="flex flex-col md:flex-row items-center">
         <img
           src={movie.Poster !== "N/A" ? movie.Poster : "https://via.placeholder.com/300x450?text=No+Image"}
           alt={movie.Title}
