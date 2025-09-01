@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import MovieDetail from './MovieDetails';
 
 function SearchForm() {
-  const Api_key = 'fake_key';
+  const Api_key = import.meta.env.VITE_MOVIE_API_KEY;
   const [movie_name, setMovieName] = useState('');
   const [movieData, setMovieData] = useState(null);
   const [error, setError] = useState(null);   
